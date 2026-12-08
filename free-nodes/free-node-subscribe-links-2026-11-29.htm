@@ -380,14 +380,14 @@ bash &lt;(curl -s -L https://github.com/v2fly/fhs-install-v2ray/raw/master/insta
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Matsuri 节点延迟排序可以自动切换吗？</h5></div>
+    <div class="panel-body">
+        Matsuri 会定期测速节点延迟，结合策略组，可自动选择延迟最低的节点处理流量。这样用户无需手动切换节点，就能保持访问速度和稳定性，优化网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Netch 的透明代理适合哪些应用场景？</h5></div>
     <div class="panel-body">
         透明代理通过 TUN 或 WinDivert 拦截系统 IP 层流量，无需配置每个应用。适合全局科学上网、在线游戏或对局域网设备统一代理的场景。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 节点延迟检测如何优化视频访问？</h5></div>
-    <div class="panel-body">
-        WinXray 定期测速节点延迟和丢包率，并结合策略组自动选择最佳节点。保证视频流量通过低延迟节点，减少缓冲和卡顿，提高播放流畅度和网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow 的 TUN 模式与 SOCKS5 代理区别是什么？</h5></div>
@@ -395,14 +395,14 @@ bash &lt;(curl -s -L https://github.com/v2fly/fhs-install-v2ray/raw/master/insta
         TUN 模式拦截系统 IP 层流量，实现全局代理；SOCKS5 代理通常只影响特定应用。TUN 更适合全局加速、游戏和视频应用，保证所有流量走节点，提高网络稳定性和速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Surfboard 的配置文件可以手动编辑吗？</h5></div>
+    <div class="panel-heading"><h5>WinXray 的 PAC 模式有什么优势？</h5></div>
     <div class="panel-body">
-        Surfboard 的配置文件是基于 YAML 格式的文本文件，可以手动编辑。通过修改策略、节点组或规则部分，用户可自由定制代理逻辑，也可通过导入订阅实现自动更新。<hr />    </div>
+        PAC 模式可根据规则动态判断流量是否走代理，无需手动切换节点。适合国内外混合访问环境，提高网络访问速度和稳定性，同时减少误操作导致的访问失败。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的传输协议选择对性能有何影响？</h5></div>
+    <div class="panel-heading"><h5>WinXray 节点延迟检测如何优化视频访问？</h5></div>
     <div class="panel-body">
-        V2Ray 支持 TCP、WebSocket、gRPC、QUIC 等多种传输协议。不同协议在延迟、抗封锁和吞吐量上差异明显。用户可根据网络环境选择最优协议，以获得稳定且高速的连接体验。<hr />    </div>
+        WinXray 定期测速节点延迟和丢包率，并结合策略组自动选择最佳节点。保证视频流量通过低延迟节点，减少缓冲和卡顿，提高播放流畅度和网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VLESS + Reality 模式如何隐藏流量特征？</h5></div>
@@ -415,19 +415,19 @@ bash &lt;(curl -s -L https://github.com/v2fly/fhs-install-v2ray/raw/master/insta
         支持。用户可手动输入节点信息或扫描二维码导入节点，并可进行修改或删除。虽然不支持自动订阅更新，但足以满足轻量用户对节点管理和流量分流的需求。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的 PAC 模式有什么优势？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的传输协议选择对性能有何影响？</h5></div>
     <div class="panel-body">
-        PAC 模式可根据规则动态判断流量是否走代理，无需手动切换节点。适合国内外混合访问环境，提高网络访问速度和稳定性，同时减少误操作导致的访问失败。<hr />    </div>
+        V2Ray 支持 TCP、WebSocket、gRPC、QUIC 等多种传输协议。不同协议在延迟、抗封锁和吞吐量上差异明显。用户可根据网络环境选择最优协议，以获得稳定且高速的连接体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Surfboard 的配置文件可以手动编辑吗？</h5></div>
+    <div class="panel-body">
+        Surfboard 的配置文件是基于 YAML 格式的文本文件，可以手动编辑。通过修改策略、节点组或规则部分，用户可自由定制代理逻辑，也可通过导入订阅实现自动更新。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Surfboard 如何结合规则屏蔽广告？</h5></div>
     <div class="panel-body">
-        Surfboard 可通过规则文件匹配广告域名或 URL，并将其重定向或阻断。结合策略组自动更新规则，可实现广告屏蔽，提高浏览体验和节省带宽。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 节点延迟排序可以自动切换吗？</h5></div>
-    <div class="panel-body">
-        Matsuri 会定期测速节点延迟，结合策略组，可自动选择延迟最低的节点处理流量。这样用户无需手动切换节点，就能保持访问速度和稳定性，优化网络体验。    </div>
+        Surfboard 可通过规则文件匹配广告域名或 URL，并将其重定向或阻断。结合策略组自动更新规则，可实现广告屏蔽，提高浏览体验和节省带宽。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -475,16 +475,16 @@ bash &lt;(curl -s -L https://github.com/v2fly/fhs-install-v2ray/raw/master/insta
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
+                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-11-9.htm" title="推荐VPN | 11月9日21.6M/S|免费VPN/SSR节点/Singbox节点/Clash节点/Trojan节点/V2ray节点/Shadowrocket节点免费节点链接地址">推荐VPN | 11月9日21.6M/S|免费VPN/SSR节点/Singbox节点/Clash节点/Trojan节点/V2ray节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/top-vpn-2026-11-7.htm" title="推荐VPN | 11月7日18.9M/S|免费VPN/V2ray节点/Trojan节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点免费节点链接地址">推荐VPN | 11月7日18.9M/S|免费VPN/V2ray节点/Trojan节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/vpn-github-2026-10-11.htm" title="推荐VPN | 10月11日21.5M/S|免费VPN/Clash节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Shadowrocket节点免费节点链接地址">推荐VPN | 10月11日21.5M/S|免费VPN/Clash节点/V2ray节点/Singbox节点/SSR节点/Trojan节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-14-vpn-proxy.htm" title="推荐VPN | 11月14日20.6M/S|免费VPN/SSR节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址">推荐VPN | 11月14日20.6M/S|免费VPN/SSR节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-15.htm" title="推荐VPN | 11月15日22.5M/S|免费VPN/Trojan节点/Clash节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点免费节点链接地址">推荐VPN | 11月15日22.5M/S|免费VPN/Trojan节点/Clash节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-top-vpn-node.htm" title="推荐VPN | 12月8日22M/S|免费VPN/V2ray节点/SSR节点/Trojan节点/Singbox节点/Shadowrocket节点/Clash节点免费节点链接地址">推荐VPN | 12月8日22M/S|免费VPN/V2ray节点/SSR节点/Trojan节点/Singbox节点/Shadowrocket节点/Clash节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-vpn-2026-11-13.htm" title="推荐VPN | 11月13日20.9M/S|免费VPN/Clash节点/SSR节点/V2ray节点/Trojan节点/Shadowrocket节点/Singbox节点免费节点链接地址">推荐VPN | 11月13日20.9M/S|免费VPN/Clash节点/SSR节点/V2ray节点/Trojan节点/Shadowrocket节点/Singbox节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-12-5.htm" title="推荐VPN | 12月5日21.1M/S|免费VPN/V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/SSR节点免费节点链接地址">推荐VPN | 12月5日21.1M/S|免费VPN/V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/SSR节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/share-vpn-2026-11-21.htm" title="推荐VPN | 11月21日20.8M/S|免费VPN/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点/Singbox节点免费节点链接地址">推荐VPN | 11月21日20.8M/S|免费VPN/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点/Singbox节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-12-free-vpn-node.htm" title="推荐VPN | 11月12日21.1M/S|免费VPN/V2ray节点/Clash节点/Shadowrocket节点/SSR节点/Singbox节点/Trojan节点免费节点链接地址">推荐VPN | 11月12日21.1M/S|免费VPN/V2ray节点/Clash节点/Shadowrocket节点/SSR节点/Singbox节点/Trojan节点免费节点链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-20-free-vpn-node.htm" title="推荐VPN | 11月20日18.5M/S|免费VPN/Clash节点/V2ray节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点免费节点链接地址">推荐VPN | 11月20日18.5M/S|免费VPN/Clash节点/V2ray节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-11-27.htm" title="推荐VPN | 11月27日22.1M/S|免费VPN/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点/SSR节点/Singbox节点免费节点链接地址">推荐VPN | 11月27日22.1M/S|免费VPN/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点/SSR节点/Singbox节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-node-share.htm" title="推荐VPN | 11月2日18.6M/S|免费VPN/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/Trojan节点/SSR节点免费节点链接地址">推荐VPN | 11月2日18.6M/S|免费VPN/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/Trojan节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-17.htm" title="推荐VPN | 11月17日20M/S|免费VPN/Trojan节点/Shadowrocket节点/Singbox节点/Clash节点/SSR节点/V2ray节点免费节点链接地址">推荐VPN | 11月17日20M/S|免费VPN/Trojan节点/Shadowrocket节点/Singbox节点/Clash节点/SSR节点/V2ray节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-20-vpn-free.htm" title="推荐VPN | 10月20日18.9M/S|免费VPN/Clash节点/Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点/SSR节点免费节点链接地址">推荐VPN | 10月20日18.9M/S|免费VPN/Clash节点/Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-12-1.htm" title="推荐VPN | 12月1日19.2M/S|免费VPN/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/SSR节点/Trojan节点免费节点链接地址">推荐VPN | 12月1日19.2M/S|免费VPN/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/SSR节点/Trojan节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-26-free-node-subscribe.htm" title="推荐VPN | 10月26日18.3M/S|免费VPN/Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash节点免费节点链接地址">推荐VPN | 10月26日18.3M/S|免费VPN/Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-vpn-free.htm" title="推荐VPN | 10月30日22.3M/S|免费VPN/SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/V2ray节点免费节点链接地址">推荐VPN | 10月30日22.3M/S|免费VPN/SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -496,13 +496,10 @@ bash &lt;(curl -s -L https://github.com/v2fly/fhs-install-v2ray/raw/master/insta
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">1</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">8</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
-            </li>
-                        <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
